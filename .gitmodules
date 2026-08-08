@@ -1,18 +1,18 @@
 [submodule "api-gateway"]
 	path = api-gateway
-	url = https://github.com/TaimoorAleem/api-gateway.git
+	url = https://github.com/TaimoorAleem/mercato-api-gateway.git
 [submodule "frontend"]
 	path = frontend
-	url = https://github.com/TaimoorAleem/frontend.git
+	url = https://github.com/TaimoorAleem/mercato-frontend.git
 [submodule "product-service"]
 	path = product-service
-	url = https://github.com/TaimoorAleem/helix.git
+	url = https://github.com/TaimoorAleem/mercato-product-service.git
 [submodule "order-service"]
 	path = order-service
-	url = https://github.com/TaimoorAleem/order-service.git
+	url = https://github.com/TaimoorAleem/mercato-order-service.git
 [submodule "inventory-service"]
 	path = inventory-service
-	url = https://github.com/TaimoorAleem/inventory-service.git
+	url = https://github.com/TaimoorAleem/mercato-inventory-service.git
 [submodule "notification-service"]
 	path = notification-service
-	url = https://github.com/TaimoorAleem/notification-service.git
+	url = https://github.com/TaimoorAleem/mercato-notification-service.git
