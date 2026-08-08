@@ -1,0 +1,18 @@
+[submodule "api-gateway"]
+	path = api-gateway
+	url = https://github.com/TaimoorAleem/api-gateway.git
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/TaimoorAleem/frontend.git
+[submodule "product-service"]
+	path = product-service
+	url = https://github.com/TaimoorAleem/helix.git
+[submodule "order-service"]
+	path = order-service
+	url = https://github.com/TaimoorAleem/order-service.git
+[submodule "inventory-service"]
+	path = inventory-service
+	url = https://github.com/TaimoorAleem/inventory-service.git
+[submodule "notification-service"]
+	path = notification-service
+	url = https://github.com/TaimoorAleem/notification-service.git
