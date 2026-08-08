@@ -1,4 +1,4 @@
-# Mesh Market
+# Mercato
 
 A distributed e-commerce platform built with Spring Boot microservices, Kafka, Keycloak, and an Angular 18 frontend.
 
@@ -106,7 +106,7 @@ The gateway's time limiter is set to **10s** rather than the more natural 3s, an
 
 ```bash
 git clone --recurse-submodules <this-repo-url>
-cd "Mesh Market"
+cd mercato
 ```
 
 Already cloned without them?
