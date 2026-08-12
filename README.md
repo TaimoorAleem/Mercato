@@ -33,36 +33,7 @@ Infrastructure is defined by whichever service owns it, there is no central comp
 
 ## Architecture
 
-```
-                    ┌──────────────────┐
-                    │  Angular SPA     │  :4200
-                    └────────┬─────────┘
-                     OIDC    │ Bearer JWT
-              ┌──────────────┼──────────────┐
-              ▼              ▼
-      ┌──────────────┐  ┌─────────────────────┐
-      │  Keycloak    │  │    API Gateway      │  :9000
-      │    :8181     │◀─┤  JWT validation     │
-      └──────────────┘  │ CORS · CircuitBreak │
-                        └──┬────────┬─────────┘
-             /api/product  │        │  /api/order
-                           ▼        ▼
-               ┌─────────────┐   ┌─────────────┐
-               │   product   │   │    order    │  :8081
-               │    :8080    │   └───┬──────┬──┘
-               └─────┬───────┘       │      │
-                     │        /api/inventory│ order-placed-event
-                     ▼               ▼      ▼
-                ┌─────────┐  ┌────────────┐  ┌─────────┐
-                │ MongoDB │  │  inventory │  │  Kafka  │
-                │         │  │   :8082    │  │  :9092  │
-                └─────────┘  └─────┬──────┘  └────┬────┘
-                                   ▼              ▼
-                              ┌─────────┐  ┌────────────────┐
-                              │  MySQL  │  │  notification  │  
-                              │  :3306  │  │     :8087      │──▶ SMTP
-                              └─────────┘  └────────────────┘
-```
+<img width="1488" height="1408" alt="diagram-export-8-12-2026-12_20_03-PM" src="https://github.com/user-attachments/assets/e2260c57-9689-48da-8ec3-50040832221b" />
 
 ### Design decisions
 
